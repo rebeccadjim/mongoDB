@@ -1,0 +1,58 @@
+[
+  {
+    "name": "T-shirt Basique",
+    "category": "Vêtements",
+    "price": 19.99,
+    "sizes": ["S", "M", "L", "XL"],
+    "inStock": true
+  },
+  {
+    "name": "Jean Slim",
+    "category": "Vêtements",
+    "price": 49.99,
+    "sizes": ["30", "32", "34", "36"],
+    "inStock": true
+  },
+  {
+    "name": "Sneakers Running",
+    "category": "Chaussures",
+    "price": 79.99,
+    "sizes": [38, 39, 40, 41, 42],
+    "inStock": true,
+    "colors": ["noir", "blanc", "bleu"]
+  },
+  {
+    "name": "Bottes d’hiver",
+    "category": "Chaussures",
+    "price": 120.00,
+    "sizes": [39, 40, 41, 42, 43],
+    "inStock": false
+  },
+  {
+    "name": "Casquette Baseball",
+    "category": "Accessoires",
+    "price": 15.00,
+    "colors": ["noir", "rouge", "bleu"],
+    "inStock": true
+  },
+  {
+    "name": "Écharpe en laine",
+    "category": "Accessoires",
+    "price": 25.00,
+    "colors": ["gris", "beige", "bleu"],
+    "inStock": true
+  },
+  {
+    "name": "Veste Hiver",
+    "category": "Vêtements",
+    "price": 99.99,
+    "sizes": ["S", "M", "L", "XL"],
+    "inStock": true,
+    "colors": ["noir", "vert"],
+    "details": {
+      "material": "Laine",
+      "waterproof": true,
+      "brand": "NordicWear"
+    }
+  }
+]
